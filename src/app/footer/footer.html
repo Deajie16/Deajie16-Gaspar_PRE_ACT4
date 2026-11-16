@@ -1,0 +1,51 @@
+<footer class="portfolio-footer">
+
+  <section class="proficiency-section">
+
+    <div class="card-heading">
+      <span>04.</span>
+
+      <h2 class="section-title">
+        Technical Proficiencies
+      </h2>
+
+      <span class="heart">♡</span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Level</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (item of proficiencies(); track item.tool) {
+          <tr>
+            <td>{{ item.tool }}</td>
+            <td>
+              <span class="level">
+                {{ item.level }}
+              </span>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+
+  </section>
+
+  <p class="copyright">
+    © {{ year }} {{ fullName() }}. Built with Angular.
+  </p>
+
+  <p class="footer-message">
+    ୨୧ Thank you for visiting my little world ୨୧
+  </p>
+
+  <span class="footer-decoration">
+    ♡ made with love & a little sparkle ♡
+  </span>
+
+</footer>

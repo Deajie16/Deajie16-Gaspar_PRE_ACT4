@@ -1,0 +1,46 @@
+/* GLOBAL STYLES */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff8fb;
+  color: #76505f;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+/* SHARED SECTION TITLE */
+
+.section-title {
+  color: #a84e75;
+  border-bottom: 2px solid #f0c5d5;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+}
+
+/* SHARED CARD HEADING */
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a84e75;
+}
+
+.card-heading h2 {
+  font-size: 21px;
+}
+
+.card-heading > span:first-child {
+  color: #d68ba8;
+}
+
+.heart {
+  margin-left: auto;
+  color: #d68ba8;
+}

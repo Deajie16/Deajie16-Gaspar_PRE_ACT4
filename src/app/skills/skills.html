@@ -1,0 +1,38 @@
+<section class="content-card">
+
+  <div class="card-heading">
+
+    <span>02.</span>
+
+    <h2 class="section-title">
+      My Skills
+    </h2>
+
+    <span class="heart">♡</span>
+
+  </div>
+
+  <p class="section-description">
+    A few little things I've learned along my journey.
+  </p>
+
+  <div class="skills-grid">
+
+    @for (skill of skills(); track skill) {
+
+      <button
+        type="button"
+        class="skill-card"
+        (click)="selectSkill(skill)">
+
+        <span>♡</span>
+
+        {{ skill }}
+
+      </button>
+
+    }
+
+  </div>
+
+</section>
